@@ -8,38 +8,38 @@
         <mnuActionUninstall>アンインストール(&amp;U)...</mnuActionUninstall>
         <mnuActionModify>変更(&amp;M)...</mnuActionModify>
         <mnuActionDelete>強制削除(&amp;F)</mnuActionDelete>
-        <mnuActionDeleteBatch>Batch &amp;Force Removal</mnuActionDeleteBatch>
+        <mnuActionDeleteBatch>一括強制削除(&amp;F)</mnuActionDeleteBatch>
         <mnuActionRemoveEntry>エントリの削除(&amp;E)</mnuActionRemoveEntry>
-        <mnuActionRemoveEntryBatch>Batch Remove &amp;Entries</mnuActionRemoveEntryBatch>
+        <mnuActionRemoveEntryBatch>エントリの一括削除(&amp;E)</mnuActionRemoveEntryBatch>
         <mnuActionJumpToRegistry>レジストリ エントリ(&amp;R)</mnuActionJumpToRegistry>
         <mnuActionJumpToProgramFolder>インストール フォルダー(&amp;I)</mnuActionJumpToProgramFolder>
         <mnuActionJumpToWebSite>プログラムの Web サイト(&amp;P)</mnuActionJumpToWebSite>
-        <mnuActionOpenWindowsStore>Open in Microsoft Store</mnuActionOpenWindowsStore>
+        <mnuActionOpenWindowsStore>Microsoft Store で開く</mnuActionOpenWindowsStore>
         <mnuActionBrowseLocation>場所の参照...</mnuActionBrowseLocation>
         <mnuActionBrowseSource>ソースの参照...</mnuActionBrowseSource>
         <mnuActionGoogleFor>ググる</mnuActionGoogleFor>
         <mnuView>表示(&amp;V)</mnuView>
-        <mnuViewDesktopApps>Desktop Apps</mnuViewDesktopApps>
-        <mnuViewWinStoreApps>Microsoft Store Apps</mnuViewWinStoreApps>
+        <mnuViewDesktopApps>デスクトップ アプリ</mnuViewDesktopApps>
+        <mnuViewWinStoreApps>Microsoft Store アプリ</mnuViewWinStoreApps>
         <mnuViewRefresh>更新(&amp;R)</mnuViewRefresh>
         <mnuViewListColumnsReset>列のリセット</mnuViewListColumnsReset>
-        <mnuViewColorScheme>Color Scheme</mnuViewColorScheme>
-        <mnuViewColorSchemeAuto>Match Windows light/dark mode</mnuViewColorSchemeAuto>
-        <mnuViewColorSchemeLight>Light mode (default)</mnuViewColorSchemeLight>
-        <mnuViewColorSchemeDark>Dark mode</mnuViewColorSchemeDark>
+        <mnuViewColorScheme>配色</mnuViewColorScheme>
+        <mnuViewColorSchemeAuto>Windows のライト/ダーク モードに合わせる</mnuViewColorSchemeAuto>
+        <mnuViewColorSchemeLight>ライト モード (既定)</mnuViewColorSchemeLight>
+        <mnuViewColorSchemeDark>ダーク モード</mnuViewColorSchemeDark>
         <mnuViewLanguage>インターフェイス言語</mnuViewLanguage>
         <mnuHelp>ヘルプ(&amp;H)</mnuHelp>
         <mnuHelpAbout>バージョン情報(&amp;A)...</mnuHelpAbout>
-        <mnuHelpHomePage>Home Page</mnuHelpHomePage>
+        <mnuHelpHomePage>ホームページ</mnuHelpHomePage>
     </MainMenu>
     <ListCtrl>
         <columnProgramName>プログラム名</columnProgramName>
         <columnSize>サイズ</columnSize>
         <columnInstallationDate>インストール日</columnInstallationDate>
-        <staticLoading>Loading, please wait...</staticLoading>
-        <staticNoItemsMatchingFilterTip>No matching items, press ESC to reset</staticNoItemsMatchingFilterTip>
-        <staticNoProgramsInCategory>Seems like no Microsoft Store apps installed</staticNoProgramsInCategory>
-        <mark32bitItem>(32-bit)</mark32bitItem>
+        <staticLoading>読み込んでいます。しばらくお待ちください...</staticLoading>
+        <staticNoItemsMatchingFilterTip>一致するアイテムがありません。Esc キーでリセットします</staticNoItemsMatchingFilterTip>
+        <staticNoProgramsInCategory>Microsoft Store アプリはインストールされていないようです</staticNoProgramsInCategory>
+        <mark32bitItem>(32 ビット)</mark32bitItem>
     </ListCtrl>
     <ExplorerBar>
         <itemShortSearchTip>入力するとプログラムを検索します</itemShortSearchTip>
@@ -69,17 +69,17 @@
         <msgCancelWizard>残されたトレースは削除されません。ウィザードを閉じてもよろしいですか?</msgCancelWizard>
         <msgRemoveEntryFailed>このアイテムのレジストリ エントリの削除に失敗しました。\nおそらくアクセス権限がありません。</msgRemoveEntryFailed>
         <msgNewVersionAvailable>新しいバージョン %s が利用可能です:</msgNewVersionAvailable>
-        <msgNewVersionAvailable2>New version of GeekUninstaller is available! Press OK to visit our website and download the newest version.</msgNewVersionAvailable2>
+        <msgNewVersionAvailable2>GeekUninstaller の新しいバージョンが利用可能です! [OK] を押すと Web サイトを開いて最新バージョンをダウンロードできます。</msgNewVersionAvailable2>
     </Messages>
     <ProVersion>
-        <statusMessage>Upgrade to PRO version</statusMessage>
-        <WhatsCool>What's cool about PRO version:</WhatsCool>
-        <Feature1>Real-time installation monitor</Feature1>
-        <Feature2>Thorough and complete removal</Feature2>
-        <Feature3>Start-up programs management</Feature3>
-        <Feature4>Modern interface, technical support</Feature4>
-        <Feature5>Batch removal</Feature5>
-        <buttonUpgrade>Upgrade</buttonUpgrade>
+        <statusMessage>PRO 版にアップグレード</statusMessage>
+        <WhatsCool>PRO 版の主な機能:</WhatsCool>
+        <Feature1>インストールのリアルタイム監視</Feature1>
+        <Feature2>徹底的で完全な削除</Feature2>
+        <Feature3>スタートアップ プログラムの管理</Feature3>
+        <Feature4>モダンなインターフェイス、テクニカル サポート</Feature4>
+        <Feature5>一括削除</Feature5>
+        <buttonUpgrade>アップグレード</buttonUpgrade>
     </ProVersion>
     <HTMLReport>
         <htmlFiles>HTML ファイル</htmlFiles>
